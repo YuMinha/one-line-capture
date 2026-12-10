@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">한 줄 캡처</string>
+    <string name="link_title">웹 계정과 연결하기</string>
+    <string name="link_help">웹(one-line.duckdns.org)의 계정 화면에서 \"코드 받기\"를 누르면 8자리 코드가 나옵니다. 그 코드를 아래에 넣으면 웹과 같은 기록에 저장됩니다.</string>
+    <string name="get_code">웹에서 코드 받기</string>
+    <string name="code_hint">연결 코드 (예: K7QM-3XPD)</string>
+    <string name="link">연결</string>
+    <string name="input_hint">점심 9000원</string>
+    <string name="open_web">목록·요약 보기 (웹)</string>
+    <string name="sign_out">이 기기 연결 해제</string>
+    <string name="widget_hint">한 줄 던지기…</string>
+    <string name="widget_description">입력칸과 방금 저장한 3개</string>
+    <string name="widget_small_description">입력칸 한 줄만</string>
+    <string name="widget_small_label">한 줄 캡처 (작게)</string>
+    <string name="tile_label">한 줄 캡처</string>
+    <string name="quick_switch">알림창·잠금화면에서 바로 입력</string>
+    <string name="quick_help">잠금화면과 알림창에 \"한 줄 입력\" 칸이 늘 떠 있습니다. 홈 화면을 길게 눌러 위젯에서 한 줄 캡처를 추가하거나, 상단바 편집에서 \"한 줄 캡처\" 타일을 넣어도 됩니다.</string>
+</resources>
